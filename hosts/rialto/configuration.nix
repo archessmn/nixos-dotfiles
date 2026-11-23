@@ -24,6 +24,12 @@
     };
 
     home.home-manager.desktop.git.enable = true;
+
+    roles = {
+      beszel.agent = {
+        enable = true;
+      };
+    };
   };
 
   # Manually set IPv6 Address

@@ -1,7 +1,7 @@
 on:
   workflow_dispatch:
   schedule:
-    - cron: 0 0 * * *
+    - cron: 0 0 * * 6
 
 name: Check for Container Image Updates
 

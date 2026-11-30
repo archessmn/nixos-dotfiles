@@ -2,6 +2,7 @@
   config,
   lib,
   pkgs,
+  unstable-pkgs,
   hostname,
   ...
 }:
@@ -32,7 +33,7 @@ in
 
     services.garage = {
       enable = true;
-      package = pkgs.garage_2;
+      package = unstable-pkgs.garage_2;
       extraEnvironment = {
         GARAGE_ALLOW_WORLD_READABLE_SECRETS = "true";
       };

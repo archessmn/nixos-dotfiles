@@ -19,6 +19,11 @@ in
       default = [ ];
     };
 
+    filesystem = mkOption {
+      type = types.str;
+      default = null;
+    };
+
     nics = mkOption {
       type = types.listOf types.str;
       default = [ ];
@@ -39,6 +44,7 @@ in
       environment = {
         KEY_FILE = config.age.secrets.beszel_key.path;
         EXTRA_FILESYSTEMS = strings.concatStringsSep "," cfg.extraFileSystems;
+        FILESYSTEM = strings.concatStringsSep "," cfg.filesystem;
         NICS = strings.concatStringsSep "," cfg.nics;
         SERVICE_PATTERNS = "jellyfin*";
       };

@@ -66,6 +66,9 @@
         extraFileSystems = [
           "/deep-storage-pool"
         ];
+        nics = [
+          "-enp0s31f6"
+        ];
       };
 
       arr = {

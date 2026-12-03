@@ -28,6 +28,7 @@
     roles = {
       beszel.agent = {
         enable = true;
+        filesystem = "dm-0";
       };
     };
   };
@@ -39,10 +40,12 @@
     };
     interfaces = {
       ens18.useDHCP = true;
-      ens18.ipv4.addresses = [{
-        address = "207.180.244.193";
-        prefixLength = 18;
-      }];
+      ens18.ipv4.addresses = [
+        {
+          address = "207.180.244.193";
+          prefixLength = 18;
+        }
+      ];
       ens18.ipv6.addresses = [
         {
           address = "2a02:c207:2377:9562::1";

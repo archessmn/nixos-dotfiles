@@ -9,6 +9,7 @@
 
 let
   cfg = config.archessmn.roles.garage;
+  garage-package = unstable-pkgs.garage_2;
 in
 
 {
@@ -33,7 +34,7 @@ in
 
     services.garage = {
       enable = true;
-      package = unstable-pkgs.garage_2;
+      package = garage-package;
       extraEnvironment = {
         GARAGE_ALLOW_WORLD_READABLE_SECRETS = "true";
       };
@@ -76,6 +77,8 @@ in
     ];
 
     users.users.archessmn.extraGroups = [ "garage" ];
+
+    home-manager.users.archessmn.home.packages = [ garage-package ];
 
     services.traefik = {
       dynamicConfigOptions = {

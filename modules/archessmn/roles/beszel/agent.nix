@@ -21,7 +21,7 @@ in
 
     filesystem = mkOption {
       type = types.str;
-      default = null;
+      default = "";
     };
 
     nics = mkOption {

@@ -42,7 +42,10 @@
       keycloak.enable = true;
 
       beszel = {
-        agent.enable = true;
+        agent = {
+          enable = true;
+          filesystem = "sda3";
+        };
         hub.enable = true;
       };
 

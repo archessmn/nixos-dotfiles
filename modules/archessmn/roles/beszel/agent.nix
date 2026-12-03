@@ -44,7 +44,7 @@ in
       environment = {
         KEY_FILE = config.age.secrets.beszel_key.path;
         EXTRA_FILESYSTEMS = strings.concatStringsSep "," cfg.extraFileSystems;
-        FILESYSTEM = strings.concatStringsSep "," cfg.filesystem;
+        FILESYSTEM = cfg.filesystem;
         NICS = strings.concatStringsSep "," cfg.nics;
         SERVICE_PATTERNS = "jellyfin*";
       };

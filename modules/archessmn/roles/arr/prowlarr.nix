@@ -28,7 +28,7 @@ in
       virtualisation.oci-containers.containers.prowlarr = {
         autoStart = true;
 
-        image = "ghcr.io/hotio/prowlarr:latest@sha256:688a5b9c1e5f0a3820666036970c83edf8092ca7aedcf2815b56282318739c46";
+        image = "ghcr.io/hotio/prowlarr:latest@sha256:16a37718fd41bb8902d8c0f328b9fb029a6c46f33898c5f2c7228940334db6cc";
 
         volumes = [
           "/opt/prowlarr/config:/config"

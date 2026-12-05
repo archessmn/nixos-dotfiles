@@ -89,7 +89,7 @@ in
               service = "garage-s3";
             };
             garage-web = {
-              rule = "Host(`static.temjin.infra.archess.mn`)";
+              rule = "Host(`static.temjin.infra.archess.mn`) || Host(`*.static.temjin.infra.archess.mn`)";
               service = "garage-web";
             };
 

@@ -86,7 +86,7 @@ in
         };
 
         immich-redis = {
-          image = "docker.io/valkey/valkey:9@sha256:67aae9a63c6e53f0defaf77ffd65038f8b29035019054c2d8a929f467017569f";
+          image = "docker.io/valkey/valkey:9@sha256:1799875a16f1e06ae9183b57166bdb8f690011266cd61de6bc818f517d5b5859";
           autoStart = true;
 
           hostname = "immich_redis";

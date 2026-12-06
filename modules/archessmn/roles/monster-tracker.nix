@@ -24,7 +24,7 @@ in
     virtualisation.oci-containers.containers.monster-tracker = {
       autoStart = true;
 
-      image = "ghcr.io/archessmn/monster-tracker:main@sha256:c5671f47cac5d2f4eed7922c13a3234027e921a452122bdfeccd8c93b67890b4";
+      image = "ghcr.io/archessmn/monster-tracker:main@sha256:e336e2591ef9f6bdbabe05668526d2d29725b0f32b39b1e5d81fce14e04ff384";
 
       environmentFiles = [
         config.age.secrets.monster-tracker_env.path

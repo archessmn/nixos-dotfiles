@@ -121,7 +121,7 @@
   virtualisation.oci-containers.containers.matterbridge = {
     autoStart = true;
 
-    image = "ghcr.io/matterbridge-org/matterbridge:latest@sha256:25bd373e524ac43ccb2ab41d51210a6199783ad4964c966d686c07da0241187c";
+    image = "ghcr.io/matterbridge-org/matterbridge:latest@sha256:93a060b99954f4780aeb11bd2b5a95b698cab53ea04a153c4ece25ee214d1e0d";
 
     volumes = [
       "${config.age.secrets.matterbridge_toml.path}:/etc/matterbridge/matterbridge.toml"

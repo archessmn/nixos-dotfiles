@@ -156,15 +156,15 @@ in
           prometheus = { };
         };
 
-        accessLog = {
-          fields = {
-            headers = {
-              names = {
-                "User-Agent" = "keep";
-              };
-            };
-          };
-        };
+        # accessLog = {
+        #   fields = {
+        #     headers = {
+        #       names = {
+        #         "User-Agent" = "keep";
+        #       };
+        #     };
+        #   };
+        # };
 
         experimental = {
           plugins = {

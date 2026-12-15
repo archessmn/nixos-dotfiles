@@ -21,7 +21,7 @@ in
     virtualisation.oci-containers.containers.sonarr = {
       autoStart = true;
 
-      image = "ghcr.io/hotio/sonarr:latest@sha256:ef2c9d269985c7d32d4237fa5395af757de464edbec0e70b0ca5e22a050545a5";
+      image = "ghcr.io/hotio/sonarr:latest@sha256:8fc749790a10d0dc9cce95dcbfaa732d82544aa5b80af5fb117801d4e3d41239";
 
       volumes = [
         "/opt/sonarr/config:/config"

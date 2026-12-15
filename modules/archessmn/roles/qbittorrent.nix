@@ -26,7 +26,7 @@ in
     virtualisation.oci-containers.containers.qbittorrent = {
       autoStart = true;
 
-      image = "ghcr.io/linuxserver/qbittorrent:latest@sha256:52871a6465e07cd7b6a9f32c3ce12c157b796b027d41fbed1dd98fcc3fb3da2b";
+      image = "ghcr.io/linuxserver/qbittorrent:latest@sha256:8adaa8513c5cc89f040a8615ad86803e8ae996e54bfe14adff0179728d7f2d5c";
 
       volumes = [
         "/opt/qbittorrent/config:/config"

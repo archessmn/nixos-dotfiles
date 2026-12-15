@@ -21,7 +21,7 @@ in
     virtualisation.oci-containers.containers.frigate = {
       autoStart = true;
 
-      image = "ghcr.io/blakeblackshear/frigate:stable@sha256:52ee4a7b4aa403347c1f31974d4faafc7157f97933c08c905c08ec6599f4f27a";
+      image = "ghcr.io/blakeblackshear/frigate:stable@sha256:a9e0ec7bddeef8ee1d1b4862104c2986156eece3dbf94727d86e0580c05e6358";
 
       # ports = [
       #   "5000:5000"

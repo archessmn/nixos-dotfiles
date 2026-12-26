@@ -26,7 +26,7 @@ in
     virtualisation.oci-containers.containers.gluetun = {
       autoStart = true;
 
-      image = "docker.io/qmcgaw/gluetun:latest@sha256:9314f77724f2ffad752c59c9a52bd0ae4d5fb834a5e9e64a313ecb6a7aa964cb";
+      image = "docker.io/qmcgaw/gluetun:latest@sha256:6409485a24f3222fa7e76ac594aaecdc0e752b1e8dd6d043e7d9b958c514d91a";
 
       capabilities = {
         NET_ADMIN = true;

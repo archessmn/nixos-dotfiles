@@ -26,7 +26,7 @@ in
     virtualisation.oci-containers.containers.vaultwarden = {
       autoStart = true;
 
-      image = "docker.io/vaultwarden/server:latest@sha256:f8863ab2519364bfc657144006682a830784e0bb501606d5e34516ee76b60b5c";
+      image = "docker.io/vaultwarden/server:latest@sha256:95bb647cb333f6f7dfa6732532368f837fd857eb64410c63308dc5364dbf82ab";
 
       ports = [
         "7003:80"

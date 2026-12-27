@@ -2,7 +2,7 @@
   description = "A very basic flake";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-26.11";
     unstable.url = "github:nixos/nixpkgs/nixos-unstable";
 
     nix-darwin = {
@@ -11,18 +11,13 @@
     };
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager/release-26.11";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
     darwin-home-manager = {
       url = "github:nix-community/home-manager/master";
       inputs.nixpkgs.follows = "unstable";
-    };
-
-    libfprint = {
-      url = "git+https://gitlab.freedesktop.org/depau/libfprint?ref=elanmoc2-working";
-      flake = false;
     };
 
     fsh = {
@@ -61,7 +56,6 @@
       nix-darwin,
       home-manager,
       darwin-home-manager,
-      libfprint,
       fsh,
       agenix,
       minegrub-theme,
@@ -86,11 +80,6 @@
           allowUnfree = true;
         };
         overlays = [
-          (import ./config/libfprint.nix {
-            inherit nixpkgs;
-            inherit libfprint;
-            system = system;
-          })
           fsh.overlays.default
           nix-minecraft.overlay
           nixocaine.overlays.default

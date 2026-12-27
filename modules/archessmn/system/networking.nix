@@ -194,8 +194,5 @@ in
         }
       ];
     };
-
-    services.avahi.publish.enable = true;
-    services.avahi.publish.userServices = true;
   };
 }

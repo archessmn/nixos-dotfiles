@@ -14,6 +14,8 @@
 
   boot.kernelModules = [ "zfs" ];
 
+  boot.zfs.forceImportRoot = false;
+
   # boot.zfs.extraPools = [ "deep-storage-pool" ];
 
   nixpkgs.hostPlatform = system;

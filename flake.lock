@@ -135,16 +135,15 @@
         ]
       },
       "locked": {
-        "lastModified": 1767463263,
-        "narHash": "sha256-HmFwk2jSn4uxpJvJd8RPVd1ZN0d7lzuyzEI32ywvTMg=",
+        "lastModified": 1798376707,
+        "narHash": "sha256-217znu2oY1/uyyZGT+HZvCmC/EWUlUE60x7pAQkYPDQ=",
         "owner": "archessmn",
         "repo": "fsh",
-        "rev": "d9fe236a895d937c4c629c37c57292a7ae7a4bdd",
+        "rev": "f3c0daf7a4fcc3ab408825965d839894f3559ccb",
         "type": "github"
       },
       "original": {
         "owner": "archessmn",
-        "ref": "fix-system-warning",
         "repo": "fsh",
         "type": "github"
       }

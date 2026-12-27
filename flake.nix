@@ -21,7 +21,7 @@
     };
 
     fsh = {
-      url = "github:archessmn/fsh?ref=fix-system-warning";
+      url = "github:archessmn/fsh";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 

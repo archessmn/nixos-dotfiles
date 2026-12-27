@@ -30,7 +30,7 @@ in
 
     services.iocaine = {
       enable = true;
-      config = {
+      settings = {
         initial-seed-file = "/run/current-system/boot.json";
         server.default = {
           bind = "127.0.0.1:42069";

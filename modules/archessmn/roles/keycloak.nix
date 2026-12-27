@@ -33,6 +33,7 @@ in
         name = "keycloak_prod";
         host = "master.postgres.service.consul";
         passwordFile = config.age.secrets.keycloak_postgres_password.path;
+        createLocally = false;
       };
     };
 

@@ -33,7 +33,10 @@
       docker = true;
 
       security.agenix.enable = true;
-      tailscale.advertiseExitNode = true;
+      tailscale = {
+        advertiseExitNode = true;
+        advertiseRoutes = "10.0.0.0/8";
+      };
     };
 
     home.home-manager.desktop.git.enable = true;

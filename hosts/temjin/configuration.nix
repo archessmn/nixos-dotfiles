@@ -35,7 +35,7 @@
       security.agenix.enable = true;
       tailscale = {
         advertiseExitNode = true;
-        advertiseRoutes = "10.0.0.0/8";
+        advertiseRoutes = "10.0.0.0/15";
       };
     };
 
@@ -146,7 +146,7 @@
       ipv4.addresses = [
         {
           address = "10.0.0.10";
-          prefixLength = 8;
+          prefixLength = 15;
         }
       ];
       ipv6.addresses = [

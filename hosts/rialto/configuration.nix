@@ -30,6 +30,11 @@
         enable = true;
         filesystem = "dm-0";
       };
+
+      kube = {
+        enable = true;
+        role = "server";
+      };
     };
   };
 

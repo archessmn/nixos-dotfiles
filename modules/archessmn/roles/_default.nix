@@ -8,6 +8,7 @@
     ./beszel
     ./consul
     ./iocaine
+    ./kube
     ./minecraft/_default.nix
     ./nomad
     ./acme.nix

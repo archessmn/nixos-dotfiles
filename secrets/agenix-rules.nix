@@ -42,6 +42,11 @@ in
   ]
   ++ systems;
 
+  "kube/token.age".publicKeys = [
+    archessmn-helios
+    rialto
+  ];
+
   # Tsuro
   "tsuro/cloudflare_dns.env.age".publicKeys = [
     archessmn-adrasteia
@@ -190,4 +195,6 @@ in
     archessmn-temjin
     temjin
   ];
+
+  # Rialto
 }

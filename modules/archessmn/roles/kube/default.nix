@@ -49,5 +49,10 @@ in
         "--service-cidr=10.43.0.0/16,fcfc:2110:6943::/112"
       ];
     };
+
+    services.openiscsi = {
+      enable = true;
+      name = "${config.networking.hostName}-initiatorhost";
+    };
   };
 }

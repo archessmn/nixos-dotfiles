@@ -25,7 +25,7 @@ in
     virtualisation.oci-containers.containers.beszel-hub = {
       autoStart = true;
 
-      image = "docker.io/henrygd/beszel:latest@sha256:d436e1a3fd53cb781df5e06aed6647242ce3fb57b95665cd1ee6923ca45c58a2";
+      image = "docker.io/henrygd/beszel:latest@sha256:404d0eacf28fed29a756c5a6d96b5491204c878c3616b32be3cb6e1e1188220e";
 
       ports = [
         "8090:8090"

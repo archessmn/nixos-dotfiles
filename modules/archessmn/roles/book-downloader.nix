@@ -23,7 +23,7 @@ in
 
       containers = {
         book-downloader = {
-          image = "ghcr.io/calibrain/shelfmark:latest@sha256:bc31784b4bd38f6fb70c1ce6f32bef152ae115663795983b1f264b860d3f9ef2";
+          image = "ghcr.io/calibrain/shelfmark:latest@sha256:09692224dbcb2ad8226256ad7ed9f3731ac5dcc391394bf36beab66a52a195e0";
           autoStart = true;
 
           networks = [

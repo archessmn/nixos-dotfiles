@@ -28,7 +28,7 @@ in
       virtualisation.oci-containers.containers.radarr = {
         autoStart = true;
 
-        image = "ghcr.io/hotio/radarr:latest@sha256:642dd8a0ec56e75f7c1e4f0e0ac6fcef2c6c7147147201aae1ea589b011fef3f";
+        image = "ghcr.io/hotio/radarr:latest@sha256:f7bfef37a8bdaf9bca3c8f08a2b652c28aa88d5addf16654e9869e229c84a1a2";
 
         volumes = [
           "/opt/radarr/config:/config"

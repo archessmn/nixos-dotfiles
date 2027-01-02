@@ -25,7 +25,7 @@ in
     virtualisation.oci-containers.containers.gluetun-protonvpn = {
       autoStart = true;
 
-      image = "docker.io/qmcgaw/gluetun:latest@sha256:6409485a24f3222fa7e76ac594aaecdc0e752b1e8dd6d043e7d9b958c514d91a";
+      image = "docker.io/qmcgaw/gluetun:latest@sha256:04a6638c0f576e13fb45e3cd4a8da284fd735aaef80f1d619a6f51688bfac577";
 
       capabilities = {
         NET_ADMIN = true;
